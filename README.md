@@ -20,21 +20,22 @@ _(Sorry for the blurry image, I seriously need to upgrade my webcam)_
 I use Bambu studio, but for other slicers the names should be the samiliar ig...
 
 **Line Width**
-Default = 0.4mm
-Initial Layer = 0.4mm
-Outer Wall = 0.4mm
-Inner Wall = 0.4mm
-Top Surface = 0.4mm
-Sparse Infill = 0.4 mm
-Internal Solid Infill = 0.4mm
-Support = 0.4mm
+- Default = 0.4mm
+- Initial Layer = 0.4mm
+- Outer Wall = 0.4mm
+- Inner Wall = 0.4mm
+- Top Surface = 0.4mm
+- Sparse Infill = 0.4 mm
+- Internal Solid Infill = 0.4mm
+- Support = 0.4mm
 
-Seam position= Random
-Wall Generator = Arachne
-Detect Thin Wall = ✔ turned on
-Skirt Loops = 2
-Brim Type = No-Brim
-Prime Tower = Disable
+
+- Seam position= Random
+- Wall Generator = Arachne
+- Detect Thin Wall = ✔ turned on
+- Skirt Loops = 2
+- Brim Type = No-Brim
+- Prime Tower = Disable
 
 **Keep everything else at default**
 **Note:** These are starting recommendations. Actual settings may need adjustments depending on filament, printer.
